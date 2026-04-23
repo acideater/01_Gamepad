@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.InputSystem;
 
+
 public class AxisReactor2D : MonoBehaviour
 {
     public InputActionReference action;
@@ -23,4 +24,6 @@ public class AxisReactor2D : MonoBehaviour
 
     void HandlePerformed(InputAction.CallbackContext ctx) => onChanged.Invoke(ctx.ReadValue<Vector2>());
     void HandleCanceled(InputAction.CallbackContext ctx) => onChanged.Invoke(Vector2.zero);
+
+   
 }

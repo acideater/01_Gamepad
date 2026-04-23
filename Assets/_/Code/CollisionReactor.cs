@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.Events;
 
+
 public class CollisionReactor : MonoBehaviour
 {
 
@@ -25,5 +26,5 @@ public class CollisionReactor : MonoBehaviour
         m_OnCollisionExit.Invoke();
     }
 
-
+    
 }
